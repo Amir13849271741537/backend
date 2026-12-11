@@ -1,0 +1,8 @@
+[project]
+name = "artex-backend"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115.6",
+  "uvicorn>=0.32.0",
+]
